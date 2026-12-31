@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-18 -6 774 437" stroke-linejoin="round" stroke-linecap="round">
+<title>Caos porteño</title>
+<defs>
+ <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#fffef7"/><stop offset="1" stop-color="#ffefcf"/></linearGradient>
+ <linearGradient id="orange" x2="0" y2="1"><stop stop-color="#ffca33"/><stop offset=".53" stop-color="#ff9b1d"/><stop offset="1" stop-color="#ff7417"/></linearGradient>
+ <linearGradient id="case" x2="0" y2="1"><stop stop-color="#42546b"/><stop offset="1" stop-color="#172436"/></linearGradient>
+ <g id="a" fill-rule="evenodd">
+ <path d="M117 64H74V53Q74 37 60 37T46 53V121Q46 137 60 137T74 121V103H117V126Q117 174 66 174H50Q1 174 1 126V48Q1 0 50 0H66Q117 0 117 47Z"/>
+ <path d="M120 171 155 3H221L256 171H211L206 142H168L163 171ZM174 108H201L188 42Z"/>
+ <path d="M307 0H329Q379 0 379 49V125Q379 174 329 174H307Q257 174 257 125V49Q257 0 307 0ZM318 37Q302 37 302 54V121Q302 137 318 137T334 121V54Q334 37 318 37Z"/>
+ <path d="M501 56H460V50Q460 34 445 34Q431 34 431 47Q431 57 447 64L472 76Q505 90 505 124Q505 174 447 174Q386 174 386 123V114H430V121Q430 138 446 138Q461 138 461 126Q461 115 442 108L418 97Q387 83 387 50Q387 0 446 0Q501 0 501 48Z"/>
+ </g>
+ <g id="b" fill-rule="evenodd">
+ <path d="M0 1H47Q83 1 83 36V49Q83 86 47 86H31V118H0ZM31 27V59H40Q52 59 52 46V40Q52 27 40 27Z"/>
+ <path id="o" d="M123 0H139Q173 0 173 34V85Q173 120 139 120H123Q89 120 89 85V34Q89 0 123 0ZM131 26Q120 26 120 38V82Q120 94 131 94T142 82V38Q142 26 131 26Z"/>
+ <path d="M182 1H229Q267 1 267 36V44Q267 65 252 73L270 118H236L222 80H214V118H182ZM214 27V55H223Q235 55 235 41Q235 27 223 27Z"/>
+ <path d="M271 1H352V29H328V118H296V29H271ZM359 1H433V28H390V46H428V72H390V91H433V118H359Z"/>
+ <path d="M441 1H472L499 58V1H528V118H498L471 64V118H441Z"/>
+ <use xlink:href="#o" transform="translate(448 0)"/>
+ </g>
+ <path id="tilde" d="M451-9Q452-36 476-29L496-22Q502-20 503-29H522Q519-2 498-8L477-15Q472-17 470-9Z"/>
+ <g id="bezel"><circle r="19.6" fill="#0e1d2e"/><circle r="15.3"/><ellipse cx="-4" cy="-5.1" rx="6.7" ry="4.9" fill="#fff" opacity=".82"/></g>
+</defs>
+<g transform="translate(100 69) rotate(-5.2) skewX(-14)">
+ <g stroke="#132437" fill="#132437" stroke-width="24">
+  <use xlink:href="#a" y="12"/><use xlink:href="#a"/>
+  <use xlink:href="#b" y="211"/><use xlink:href="#b" y="199"/>
+  <path d="M16 49H-30M5 81H-53M5 114H-23M16 238H-25M7 269H-46"/>
+ </g>
+ <path d="M-30 49H-7M-53 81H-7M-23 114H-7" fill="none" stroke="#fff9ec" stroke-width="8"/>
+ <path d="M-25 238H-8M-46 269H-8" stroke="#ffaf23" stroke-width="8"/>
+ <use xlink:href="#a" y="9" stroke="#acbdc3" fill="#acbdc3" stroke-width="3"/>
+ <use xlink:href="#a" stroke="url(#cream)" fill="url(#cream)" stroke-width="3"/>
+ <g transform="translate(518 0)">
+  <rect x="-2" y="-3" width="102" height="187" rx="26" fill="#132437" stroke="#132437" stroke-width="16"/>
+  <rect x="0" y="-2" width="97" height="176" rx="23" fill="#d15616"/>
+  <rect x="0" y="-6" width="97" height="171" rx="23" fill="#ffb223"/>
+  <rect x="9" y="3" width="79" height="153" rx="17" fill="url(#case)" stroke="#172437" stroke-width="5"/>
+  <g transform="translate(48 33) scale(1.16)"><use xlink:href="#bezel" fill="#ff4537"/><use xlink:href="#bezel" y="40" fill="#ffd035"/><use xlink:href="#bezel" y="80" fill="#20e591"/></g>
+  <path d="M102 9 116-8M107 37H135M102 65 119 83" stroke="#162539" stroke-width="20"/>
+  <path d="M102 9 116-8M107 37H135M102 65 119 83" stroke="#ffb925" stroke-width="7"/>
+ </g>
+ <g transform="translate(0 199)">
+  <use xlink:href="#tilde" fill="#172333" stroke="#132437" stroke-width="16"/>
+  <use xlink:href="#b" stroke="#132437" fill="#132437" stroke-width="22"/>
+  <use xlink:href="#b" y="8" stroke="#d75013" fill="#d75013" stroke-width="2.5"/>
+  <use xlink:href="#b" stroke="url(#orange)" fill="url(#orange)" stroke-width="2.5"/>
+  <use xlink:href="#tilde" fill="#ffc02a"/>
+  <path d="M6 14V6H45M106 12Q112 5 126 5H138M188 13V6H225M276 7H344M365 15V7H421M446 17V7H464M551 13Q556 5 575 5H586" fill="none" stroke="#ffe09a" stroke-width="3.8"/>
+ </g>
+</g></svg>

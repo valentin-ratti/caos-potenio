@@ -1,0 +1,16 @@
+{
+  "name": "caos-potenio",
+  "private": true,
+  "description": "Controlá los semáforos de cinco barrios de Buenos Aires y sobreviví al tránsito de la 9 de Julio.",
+  "scripts": {
+    "test": "node tests/road.mjs && node tests/offline.mjs",
+    "build": "node tools/build.cjs",
+    "check": "node tools/build.cjs --check && node tests/offline.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}
